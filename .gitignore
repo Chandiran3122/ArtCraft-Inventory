@@ -1,0 +1,22 @@
+.DS_Store
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+
+# Xcode
+*.xcuserdatad/
+
+# Firebase configuration
+GoogleService-Info.plist
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.p8
+*.p12
+*.mobileprovision
+
+# Node
+node_modules/
